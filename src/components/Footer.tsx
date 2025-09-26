@@ -8,26 +8,26 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Company Info */}
           <div className="col-span-1 md:col-span-2">
-            <div className="flex items-center space-x-2 mb-4">
-              <div className="w-8 h-8 bg-gradient-to-r from-primary to-primary/80 rounded-lg"></div>
-              <span className="text-xl font-bold text-foreground">ProWindows</span>
+            <div className="flex items-center space-x-3 mb-4">
+              <div className="w-10 h-10 bg-gradient-to-br from-primary via-primary/90 to-primary/70 rounded-xl shadow-lg"></div>
+              <span className="text-2xl font-bold bg-gradient-to-r from-primary to-primary/80 bg-clip-text text-transparent">DEKORI</span>
             </div>
             <p className="text-muted-foreground mb-4 max-w-md">
               Professional manufacturer of high-quality plastic windows, doors, wooden doors, 
-              and aluminum shutters. Serving customers with excellence since 2005.
+              and aluminum shutters. Led by Halil Habimi, serving customers with excellence since 2005.
             </p>
-            <div className="space-y-2">
-              <div className="flex items-center space-x-2 text-sm text-muted-foreground">
-                <MapPin className="w-4 h-4" />
+            <div className="space-y-3">
+              <div className="flex items-center space-x-3 text-sm text-muted-foreground">
+                <MapPin className="w-4 h-4 text-primary" />
                 <span>123 Industrial Avenue, Manufacturing District</span>
               </div>
-              <div className="flex items-center space-x-2 text-sm text-muted-foreground">
-                <Phone className="w-4 h-4" />
-                <span>+1 (555) 123-4567</span>
+              <div className="flex items-center space-x-3 text-sm text-muted-foreground">
+                <Phone className="w-4 h-4 text-primary" />
+                <span>+38349257164 / +38344257164</span>
               </div>
-              <div className="flex items-center space-x-2 text-sm text-muted-foreground">
-                <Mail className="w-4 h-4" />
-                <span>info@prowindows.com</span>
+              <div className="flex items-center space-x-3 text-sm text-muted-foreground">
+                <Mail className="w-4 h-4 text-primary" />
+                <span>abimileon.com</span>
               </div>
             </div>
           </div>
@@ -73,7 +73,7 @@ const Footer = () => {
 
         <div className="border-t border-border mt-8 pt-8 flex flex-col sm:flex-row justify-between items-center">
           <p className="text-sm text-muted-foreground">
-            © 2024 ProWindows. All rights reserved.
+            © 2024 DEKORI. All rights reserved.
           </p>
           <div className="flex space-x-4 mt-4 sm:mt-0">
             <a href="#" className="text-muted-foreground hover:text-primary transition-colors">

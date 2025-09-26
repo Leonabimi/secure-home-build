@@ -100,22 +100,24 @@ const Index = () => {
             </Badge>
             <h1 className="text-5xl lg:text-7xl font-bold text-foreground mb-6 leading-tight">
               Premium Windows,
-              <span className="text-primary"> Doors & Shutters</span>
+              <span className="bg-gradient-to-r from-primary via-primary/90 to-primary/70 bg-clip-text text-transparent"> Doors & Shutters</span>
             </h1>
             <p className="text-xl text-muted-foreground mb-8 max-w-2xl">
               Transform your space with our expertly crafted plastic windows, doors, wooden doors, 
-              and aluminum shutters. Quality, durability, and style in every product.
+              and aluminum shutters. Led by Halil Habimi, delivering quality, durability, and style in every product.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button variant="cta" size="xl" asChild>
+              <Button variant="cta" size="xl" asChild className="group">
                 <Link to="/contact">
                   Get Free Quote
-                  <ArrowRight className="w-5 h-5" />
+                  <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
                 </Link>
               </Button>
-              <Button variant="outline" size="xl" asChild>
+              <Button variant="outline" size="xl" asChild className="group hover:border-primary/50 hover:text-primary backdrop-blur-sm">
                 <Link to="/products">
-                  View Products
+                  <span className="group-hover:bg-gradient-to-r group-hover:from-primary group-hover:to-primary/80 group-hover:bg-clip-text group-hover:text-transparent transition-all duration-300">
+                    View Products
+                  </span>
                 </Link>
               </Button>
             </div>
@@ -126,26 +128,27 @@ const Index = () => {
       {/* Features Section */}
       <section className="py-16 bg-secondary">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-foreground mb-4">
-              Why Choose ProWindows?
-            </h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              We deliver exceptional quality and service backed by nearly two decades of experience.
-            </p>
-          </div>
+            <div className="text-center mb-12">
+              <h2 className="text-3xl font-bold text-foreground mb-4">
+                Why Choose 
+                <span className="bg-gradient-to-r from-primary via-primary/90 to-primary/70 bg-clip-text text-transparent"> DEKORI</span>?
+              </h2>
+              <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+                We deliver exceptional quality and service backed by nearly two decades of experience.
+              </p>
+            </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {features.map((feature, index) => (
-              <Card key={index} className="text-center border-none shadow-sm bg-background/50">
-                <CardContent className="pt-6">
-                  <div className="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center mx-auto mb-4">
-                    <feature.icon className="w-6 h-6 text-primary" />
+              <Card key={index} className="text-center border-none shadow-lg bg-gradient-to-br from-background via-background to-background/95 hover:shadow-xl hover:scale-105 transition-all duration-400 backdrop-blur-sm">
+                <CardContent className="pt-8 pb-6">
+                  <div className="bg-gradient-to-br from-primary/20 via-primary/15 to-primary/10 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg hover:shadow-primary/20 transition-all duration-300">
+                    <feature.icon className="w-8 h-8 text-primary" />
                   </div>
-                  <h3 className="text-lg font-semibold text-foreground mb-2">
+                  <h3 className="text-lg font-semibold text-foreground mb-3">
                     {feature.title}
                   </h3>
-                  <p className="text-sm text-muted-foreground">
+                  <p className="text-sm text-muted-foreground leading-relaxed">
                     {feature.description}
                   </p>
                 </CardContent>
@@ -170,24 +173,29 @@ const Index = () => {
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {products.map((product, index) => (
-              <Card key={index} className="group cursor-pointer hover:shadow-lg transition-all duration-300">
+              <Card key={index} className="group cursor-pointer hover:shadow-2xl hover:shadow-primary/10 hover:scale-105 transition-all duration-500 border-none bg-gradient-to-br from-background to-background/95 backdrop-blur-sm">
                 <CardContent className="p-0">
                   <div className="relative overflow-hidden rounded-t-lg">
                     <img
                       src={product.image}
                       alt={product.title}
-                      className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
+                      className="w-full h-52 object-cover group-hover:scale-110 transition-transform duration-500"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent group-hover:from-primary/20"></div>
+                    <div className="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                      <div className="bg-white/90 backdrop-blur-sm rounded-full p-2">
+                        <ArrowRight className="w-4 h-4 text-primary" />
+                      </div>
+                    </div>
                   </div>
                   <div className="p-6">
-                    <h3 className="text-xl font-semibold text-foreground mb-2">
+                    <h3 className="text-xl font-semibold text-foreground mb-3 group-hover:text-primary transition-colors duration-300">
                       {product.title}
                     </h3>
-                    <p className="text-muted-foreground mb-4 text-sm">
+                    <p className="text-muted-foreground mb-4 text-sm leading-relaxed">
                       {product.description}
                     </p>
-                    <Button variant="outline" size="sm" asChild className="w-full">
+                    <Button variant="outline" size="sm" asChild className="w-full group-hover:border-primary/50 group-hover:text-primary transition-all duration-300">
                       <Link to={product.href}>
                         Learn More
                         <ArrowRight className="w-4 h-4" />
@@ -248,25 +256,27 @@ const Index = () => {
               </div>
             </div>
             
-            <div className="relative">
-              <div className="bg-gradient-to-br from-primary/20 to-primary/10 rounded-lg p-8 text-center">
-                <Award className="w-16 h-16 text-primary mx-auto mb-4" />
-                <h3 className="text-2xl font-bold text-foreground mb-2">Quality Guaranteed</h3>
-                <p className="text-muted-foreground mb-6">
-                  Every product comes with our comprehensive warranty and satisfaction guarantee.
-                </p>
-                <div className="grid grid-cols-2 gap-4 text-center">
-                  <div>
-                    <div className="text-3xl font-bold text-primary">5-15</div>
-                    <div className="text-sm text-muted-foreground">Year Warranty</div>
+              <div className="relative">
+                <div className="bg-gradient-to-br from-primary/20 via-primary/15 to-primary/10 rounded-2xl p-8 text-center backdrop-blur-sm border border-primary/10 shadow-xl">
+                  <div className="bg-gradient-to-br from-primary/30 to-primary/20 w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg">
+                    <Award className="w-10 h-10 text-primary" />
                   </div>
-                  <div>
-                    <div className="text-3xl font-bold text-primary">100%</div>
-                    <div className="text-sm text-muted-foreground">Satisfaction</div>
+                  <h3 className="text-2xl font-bold text-foreground mb-3">Quality Guaranteed</h3>
+                  <p className="text-muted-foreground mb-8 leading-relaxed">
+                    Every product comes with our comprehensive warranty and satisfaction guarantee.
+                  </p>
+                  <div className="grid grid-cols-2 gap-6 text-center">
+                    <div className="bg-white/50 backdrop-blur-sm rounded-xl p-4 border border-primary/10">
+                      <div className="text-4xl font-bold bg-gradient-to-r from-primary to-primary/80 bg-clip-text text-transparent">5-15</div>
+                      <div className="text-sm text-muted-foreground font-medium">Year Warranty</div>
+                    </div>
+                    <div className="bg-white/50 backdrop-blur-sm rounded-xl p-4 border border-primary/10">
+                      <div className="text-4xl font-bold bg-gradient-to-r from-primary to-primary/80 bg-clip-text text-transparent">100%</div>
+                      <div className="text-sm text-muted-foreground font-medium">Satisfaction</div>
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
           </div>
         </div>
       </section>
@@ -285,18 +295,21 @@ const Index = () => {
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {testimonials.map((testimonial, index) => (
-              <Card key={index} className="border-none shadow-sm bg-background/50">
-                <CardContent className="pt-6">
-                  <div className="flex items-center mb-4">
+              <Card key={index} className="border-none shadow-lg bg-gradient-to-br from-background via-background to-background/95 hover:shadow-xl hover:scale-105 transition-all duration-400 backdrop-blur-sm">
+                <CardContent className="pt-8 pb-6">
+                  <div className="flex items-center justify-center mb-6">
                     {Array.from({ length: testimonial.rating }).map((_, i) => (
-                      <Star key={i} className="w-4 h-4 text-yellow-400 fill-current" />
+                      <Star key={i} className="w-5 h-5 text-yellow-400 fill-current drop-shadow-sm" />
                     ))}
                   </div>
-                  <p className="text-muted-foreground mb-4 italic">
+                  <p className="text-muted-foreground mb-6 italic text-center leading-relaxed">
                     "{testimonial.text}"
                   </p>
-                  <div className="font-semibold text-foreground">
-                    {testimonial.name}
+                  <div className="text-center">
+                    <div className="font-semibold text-foreground text-lg">
+                      {testimonial.name}
+                    </div>
+                    <div className="w-8 h-0.5 bg-gradient-to-r from-primary to-primary/60 mx-auto mt-2"></div>
                   </div>
                 </CardContent>
               </Card>
@@ -324,7 +337,7 @@ const Index = () => {
             </Button>
             <Button variant="outline" size="xl">
               <Phone className="w-5 h-5" />
-              Call (555) 123-4567
+              Call +38349257164
             </Button>
           </div>
         </div>

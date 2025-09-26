@@ -40,13 +40,16 @@ const About = () => {
       <section className="bg-gradient-to-b from-secondary to-background py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <Badge variant="secondary" className="mb-4">About ProWindows</Badge>
+            <Badge variant="secondary" className="mb-4">About DEKORI</Badge>
             <h1 className="text-4xl lg:text-5xl font-bold text-foreground mb-6">
-              Crafting Excellence Since 2005
+              <span className="bg-gradient-to-r from-primary via-primary/90 to-primary/70 bg-clip-text text-transparent">
+                Crafting Excellence Since 2005
+              </span>
             </h1>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
               We are a leading manufacturer specializing in high-quality plastic windows, 
-              doors, wooden doors, and aluminum shutters, serving customers with dedication and expertise.
+              doors, wooden doors, and aluminum shutters. Under the leadership of Halil Habimi, 
+              we serve customers with dedication, expertise, and unwavering commitment to excellence.
             </p>
           </div>
 
@@ -71,21 +74,23 @@ const About = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-3xl font-bold text-foreground mb-6">Our Story</h2>
-              <div className="space-y-4 text-muted-foreground">
+              <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
-                  Founded in 2005, ProWindows began as a small family business with a simple mission: 
-                  to provide homeowners and businesses with exceptional quality windows and doors that 
-                  combine functionality, durability, and aesthetic appeal.
+                  Founded in 2005 by visionary entrepreneur Halil Habimi, DEKORI began as a family business 
+                  with a simple yet powerful mission: to provide homeowners and businesses with exceptional 
+                  quality windows and doors that seamlessly combine functionality, durability, and aesthetic appeal.
                 </p>
                 <p>
-                  Over the years, we have grown into a trusted industry leader, expanding our product 
-                  range to include plastic windows, plastic doors, wooden doors, and aluminum shutters. 
-                  Our commitment to innovation and quality has remained unchanged throughout our journey.
+                  Under Halil's leadership, we have grown into a trusted industry leader, expanding our product 
+                  range to include premium plastic windows, elegant plastic doors, handcrafted wooden doors, 
+                  and innovative aluminum shutters. Our commitment to innovation, quality, and customer satisfaction 
+                  has remained the cornerstone of our success throughout our remarkable journey.
                 </p>
                 <p>
-                  Today, we pride ourselves on being more than just manufacturers – we are partners in 
-                  creating beautiful, secure, and energy-efficient solutions for your home or business. 
-                  Every product we create reflects our dedication to excellence and our customers' satisfaction.
+                  Today, DEKORI stands as more than just a manufacturer – we are your partners in creating 
+                  beautiful, secure, and energy-efficient solutions that enhance your living and working spaces. 
+                  Every product we create reflects Halil Habimi's dedication to excellence and our unwavering 
+                  commitment to customer satisfaction.
                 </p>
               </div>
               <Button variant="cta" className="mt-6">
@@ -141,12 +146,12 @@ const About = () => {
       {/* Why Choose Us */}
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-foreground mb-4">Why Choose ProWindows?</h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              With nearly two decades of experience, we deliver exceptional quality and service.
-            </p>
-          </div>
+            <div className="text-center mb-12">
+              <h2 className="text-3xl font-bold text-foreground mb-4">Why Choose DEKORI?</h2>
+              <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+                With nearly two decades of experience under Halil Habimi's leadership, we deliver exceptional quality and service.
+              </p>
+            </div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="text-center">

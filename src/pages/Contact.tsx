@@ -44,13 +44,13 @@ const Contact = () => {
     {
       icon: Phone,
       title: 'Phone',
-      details: ['+1 (555) 123-4567', '+1 (555) 123-4568'],
+      details: ['+38349257164', '+38344257164'],
       description: 'Call us for immediate assistance'
     },
     {
       icon: Mail,
       title: 'Email',
-      details: ['info@prowindows.com', 'quotes@prowindows.com'],
+      details: ['abimileon.com'],
       description: 'Send us your questions anytime'
     },
     {
@@ -86,19 +86,19 @@ const Contact = () => {
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
-            {contactInfo.map((info, index) => (
-              <Card key={index} className="text-center border-none shadow-sm bg-card/50">
+                    {contactInfo.map((info, index) => (
+              <Card key={index} className="text-center border-none shadow-lg bg-gradient-to-br from-card to-card/80 hover:shadow-xl transition-all duration-400">
                 <CardContent className="pt-6">
-                  <div className="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center mx-auto mb-4">
-                    <info.icon className="w-6 h-6 text-primary" />
+                  <div className="bg-gradient-to-br from-primary/20 to-primary/10 w-14 h-14 rounded-xl flex items-center justify-center mx-auto mb-4 shadow-lg">
+                    <info.icon className="w-7 h-7 text-primary" />
                   </div>
-                  <h3 className="text-lg font-semibold text-foreground mb-2">{info.title}</h3>
+                  <h3 className="text-lg font-semibold text-foreground mb-3">{info.title}</h3>
                   {info.details.map((detail, idx) => (
                     <p key={idx} className="text-sm text-foreground font-medium mb-1">
                       {detail}
                     </p>
                   ))}
-                  <p className="text-xs text-muted-foreground mt-2">{info.description}</p>
+                  <p className="text-xs text-muted-foreground mt-3">{info.description}</p>
                 </CardContent>
               </Card>
             ))}
@@ -224,7 +224,7 @@ const Contact = () => {
                   <div className="space-y-3">
                     <Button variant="cta" className="w-full">
                       <Phone className="w-4 h-4" />
-                      Call (555) 123-4567
+                      Call +38349257164
                     </Button>
                     <Button variant="outline" className="w-full">
                       Request Online Quote
