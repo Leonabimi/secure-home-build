@@ -1,107 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
-
 @layer base {
   :root {
+    /* Premium dark charcoal palette with warm gold accent */
     --background: 0 0% 100%;
-    --foreground: 210 11% 15%;
+    --foreground: 220 13% 12%;
 
     --card: 0 0% 100%;
-    --card-foreground: 210 11% 15%;
+    --card-foreground: 220 13% 12%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 210 11% 15%;
+    --popover-foreground: 220 13% 12%;
 
-    --primary: 214 84% 56%;
-    --primary-foreground: 0 0% 100%;
-    --primary-hover: 214 84% 48%;
+    --primary: 38 65% 52%;             /* warm gold */
+    --primary-foreground: 220 25% 8%;
+    --primary-glow: 42 85% 65%;
 
-    --secondary: 210 20% 98%;
-    --secondary-foreground: 210 11% 15%;
+    --charcoal: 220 18% 10%;
+    --charcoal-foreground: 0 0% 98%;
 
-    --muted: 210 20% 96%;
-    --muted-foreground: 210 6% 46%;
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 220 13% 12%;
 
-    --accent: 210 20% 94%;
-    --accent-foreground: 210 11% 15%;
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 8% 42%;
 
-    --destructive: 0 84.2% 60.2%;
+    --accent: 38 65% 52%;
+    --accent-foreground: 220 25% 8%;
+
+    --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 210 20% 90%;
-    --input: 210 20% 90%;
-    --ring: 214 84% 56%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 38 65% 52%;
 
-    /* Modern design tokens */
-    --gradient-primary: linear-gradient(135deg, hsl(214 84% 56%) 0%, hsl(214 84% 48%) 50%, hsl(214 90% 45%) 100%);
-    --gradient-hero: linear-gradient(135deg, hsl(214 84% 56% / 0.15) 0%, hsl(210 20% 98%) 100%);
-    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%) 0%, hsl(210 20% 99%) 100%);
-    --gradient-modern: linear-gradient(120deg, hsl(214 84% 56%) 0%, hsl(220 88% 58%) 50%, hsl(230 85% 60%) 100%);
-    --shadow-elegant: 0 20px 60px -15px hsl(214 84% 56% / 0.3);
-    --shadow-card: 0 8px 30px -8px hsl(210 11% 15% / 0.12);
-    --shadow-modern: 0 25px 80px -20px hsl(214 84% 56% / 0.4);
-    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-    --transition-bounce: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --radius: 1rem;
 
-    --radius: 0.5rem;
+    /* Premium tokens */
+    --gradient-gold: linear-gradient(135deg, hsl(38 65% 52%) 0%, hsl(42 85% 62%) 50%, hsl(35 70% 48%) 100%);
+    --gradient-charcoal: linear-gradient(135deg, hsl(220 18% 10%) 0%, hsl(220 15% 16%) 100%);
+    --gradient-hero: linear-gradient(180deg, hsl(220 18% 8% / 0.2) 0%, hsl(220 18% 8% / 0.85) 100%);
+    --gradient-glass: linear-gradient(135deg, hsl(0 0% 100% / 0.08) 0%, hsl(0 0% 100% / 0.02) 100%);
+
+    --shadow-gold: 0 20px 60px -20px hsl(38 65% 52% / 0.45);
+    --shadow-soft: 0 12px 40px -12px hsl(220 18% 10% / 0.12);
+    --shadow-elegant: 0 30px 80px -25px hsl(220 18% 10% / 0.25);
+    --shadow-glow: 0 0 60px hsl(38 65% 52% / 0.3);
+
+    --ease-premium: cubic-bezier(0.16, 1, 0.3, 1);
+    --transition-smooth: all 0.5s var(--ease-premium);
 
     --sidebar-background: 0 0% 98%;
-
     --sidebar-foreground: 240 5.3% 26.1%;
-
     --sidebar-primary: 240 5.9% 10%;
-
     --sidebar-primary-foreground: 0 0% 98%;
-
     --sidebar-accent: 240 4.8% 95.9%;
-
     --sidebar-accent-foreground: 240 5.9% 10%;
-
     --sidebar-border: 220 13% 91%;
-
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
 
   .dark {
-    --background: 210 11% 8%;
-    --foreground: 210 20% 96%;
+    --background: 220 18% 7%;
+    --foreground: 0 0% 96%;
 
-    --card: 210 11% 12%;
-    --card-foreground: 210 20% 96%;
+    --card: 220 18% 10%;
+    --card-foreground: 0 0% 96%;
 
-    --popover: 210 11% 12%;
-    --popover-foreground: 210 20% 96%;
+    --popover: 220 18% 10%;
+    --popover-foreground: 0 0% 96%;
 
-    --primary: 214 84% 56%;
-    --primary-foreground: 0 0% 100%;
-    --primary-hover: 214 84% 48%;
+    --primary: 42 85% 60%;
+    --primary-foreground: 220 25% 8%;
+    --primary-glow: 42 90% 70%;
 
-    --secondary: 210 11% 16%;
-    --secondary-foreground: 210 20% 96%;
+    --charcoal: 220 18% 4%;
+    --charcoal-foreground: 0 0% 98%;
 
-    --muted: 210 11% 16%;
-    --muted-foreground: 210 6% 64%;
+    --secondary: 220 15% 13%;
+    --secondary-foreground: 0 0% 96%;
 
-    --accent: 210 11% 16%;
-    --accent-foreground: 210 20% 96%;
+    --muted: 220 15% 13%;
+    --muted-foreground: 220 8% 65%;
 
-    --destructive: 0 62.8% 50%;
+    --accent: 42 85% 60%;
+    --accent-foreground: 220 25% 8%;
+
+    --destructive: 0 70% 50%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 210 11% 20%;
-    --input: 210 11% 20%;
-    --ring: 214 84% 56%;
+    --border: 220 15% 18%;
+    --input: 220 15% 18%;
+    --ring: 42 85% 60%;
 
-    /* Dark mode custom tokens */
-    --gradient-primary: linear-gradient(135deg, hsl(214 84% 56%) 0%, hsl(214 84% 48%) 100%);
-    --gradient-hero: linear-gradient(135deg, hsl(214 84% 56% / 0.1) 0%, hsl(210 11% 12%) 100%);
-    --shadow-elegant: 0 10px 40px -15px hsl(214 84% 56% / 0.3);
-    --shadow-card: 0 4px 20px -8px hsl(0 0% 0% / 0.3);
+    --gradient-glass: linear-gradient(135deg, hsl(0 0% 100% / 0.06) 0%, hsl(0 0% 100% / 0.01) 100%);
+    --shadow-soft: 0 12px 40px -12px hsl(0 0% 0% / 0.5);
+    --shadow-elegant: 0 30px 80px -25px hsl(0 0% 0% / 0.6);
+
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
@@ -118,7 +118,60 @@ All colors MUST be HSL.
     @apply border-border;
   }
 
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Playfair Display', Georgia, serif;
+    letter-spacing: -0.02em;
   }
 }
+
+@layer components {
+  .glass {
+    @apply backdrop-blur-xl border border-white/10;
+    background: var(--gradient-glass);
+  }
+
+  .glass-dark {
+    @apply backdrop-blur-xl border border-white/5;
+    background: linear-gradient(135deg, hsl(220 18% 10% / 0.7) 0%, hsl(220 18% 10% / 0.5) 100%);
+  }
+
+  .text-gradient-gold {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-gold);
+  }
+
+  .grain::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: radial-gradient(hsl(0 0% 100% / 0.03) 1px, transparent 1px);
+    background-size: 4px 4px;
+  }
+
+  .marquee-track {
+    animation: marquee 40s linear infinite;
+  }
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@keyframes float-soft {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  50%      { transform: translateY(-20px) translateX(10px); }
+}
+
+.animate-float-soft { animation: float-soft 8s ease-in-out infinite; }
