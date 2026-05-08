@@ -1,71 +1,102 @@
-import { MapPin, Phone, Mail, Facebook, Instagram, Linkedin } from 'lucide-react';
+import { MapPin, Phone, Mail, Facebook, Instagram, Linkedin, Send } from 'lucide-react';
+import { Input } from '@/components/ui/input';
+import { Button } from '@/components/ui/button';
 
 const Footer = () => {
   return (
-    <footer className="bg-secondary border-t border-border">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-          <div className="col-span-1 md:col-span-2">
-            <div className="flex items-center space-x-3 mb-4">
-              <div className="w-10 h-10 bg-gradient-to-br from-primary via-primary/90 to-primary/70 rounded-xl shadow-lg"></div>
-              <span className="text-2xl font-bold bg-gradient-to-r from-primary to-primary/80 bg-clip-text text-transparent">DEKORI</span>
+    <footer className="relative bg-charcoal text-charcoal-foreground overflow-hidden">
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,hsl(var(--primary)/0.15),transparent_50%)]" />
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        {/* Newsletter */}
+        <div className="glass rounded-3xl p-8 md:p-12 mb-16 border-white/10">
+          <div className="grid md:grid-cols-2 gap-8 items-center">
+            <div>
+              <h3 className="font-display text-3xl md:text-4xl font-semibold mb-2">
+                Qëndroni të <span className="text-gradient-gold">informuar</span>
+              </h3>
+              <p className="text-white/60">Oferta ekskluzive, projekte të reja dhe këshilla nga ekspertët tanë.</p>
             </div>
-            <p className="text-muted-foreground mb-4 max-w-md">
-              Prodhues profesional i dritareve plastike, dyerve plastike e të drurit, dhe roletnave të aluminit. Udhëhequr nga Halil Habimi, duke shërbyer me ekselencë që nga 2005.
+            <form className="flex gap-3">
+              <Input
+                type="email"
+                placeholder="Email adresa juaj"
+                className="bg-white/5 border-white/10 text-white placeholder:text-white/40 h-12 rounded-full px-5"
+              />
+              <Button variant="cta" size="lg" className="rounded-full shrink-0">
+                <Send className="w-4 h-4" />
+              </Button>
+            </form>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
+          <div className="md:col-span-2">
+            <div className="flex items-center space-x-3 mb-5">
+              <div className="w-10 h-10 bg-[image:var(--gradient-gold)] rounded-xl shadow-[var(--shadow-gold)]" />
+              <span className="text-2xl font-display font-bold">
+                DEKO<span className="text-gradient-gold">RI</span>
+              </span>
+            </div>
+            <p className="text-white/60 mb-6 max-w-md leading-relaxed">
+              Prodhues premium i dritareve, dyerve dhe roletnave të aluminit. Udhëhequr nga Halil Habimi,
+              duke shërbyer me ekselencë që nga viti 2005.
             </p>
-            <div className="space-y-3">
-              <div className="flex items-center space-x-3 text-sm text-muted-foreground">
-                <MapPin className="w-4 h-4 text-primary" />
-                <span>Kosovë</span>
+            <div className="space-y-3 text-sm">
+              <div className="flex items-center gap-3 text-white/70 hover:text-primary transition-colors">
+                <MapPin className="w-4 h-4 text-primary" /> <span>Kosovë</span>
               </div>
-              <div className="flex items-center space-x-3 text-sm text-muted-foreground">
-                <Phone className="w-4 h-4 text-primary" />
-                <span>+383 49 257 164 / +383 44 257 164</span>
-              </div>
-              <div className="flex items-center space-x-3 text-sm text-muted-foreground">
-                <Mail className="w-4 h-4 text-primary" />
-                <span>abimileon.com</span>
-              </div>
+              <a href="tel:+38349257164" className="flex items-center gap-3 text-white/70 hover:text-primary transition-colors">
+                <Phone className="w-4 h-4 text-primary" /> <span>+383 49 257 164 / +383 44 257 164</span>
+              </a>
+              <a href="mailto:info@dekori.com" className="flex items-center gap-3 text-white/70 hover:text-primary transition-colors">
+                <Mail className="w-4 h-4 text-primary" /> <span>abimileon.com</span>
+              </a>
             </div>
           </div>
 
           <div>
-            <h3 className="font-semibold text-foreground mb-4">Lidhje të Shpejta</h3>
-            <ul className="space-y-2 text-sm">
+            <h4 className="font-semibold mb-5 text-white">Navigimi</h4>
+            <ul className="space-y-3 text-sm">
               {[
                 { href: '#home', label: 'Ballina' },
-                { href: '#products', label: 'Produktet' },
                 { href: '#services', label: 'Shërbimet' },
+                { href: '#projects', label: 'Projektet' },
                 { href: '#about', label: 'Rreth Nesh' },
                 { href: '#contact', label: 'Kontakti' },
-              ].map((link) => (
-                <li key={link.href}>
-                  <a href={link.href} className="text-muted-foreground hover:text-primary transition-colors">{link.label}</a>
+              ].map((l) => (
+                <li key={l.href}>
+                  <a href={l.href} className="text-white/60 hover:text-primary transition-colors">{l.label}</a>
                 </li>
               ))}
             </ul>
           </div>
 
           <div>
-            <h3 className="font-semibold text-foreground mb-4">Produktet & Shërbimet</h3>
-            <ul className="space-y-2 text-sm text-muted-foreground">
-              <li>Dritare Plastike</li>
-              <li>Dyer Plastike</li>
-              <li>Dyer Druri</li>
+            <h4 className="font-semibold mb-5 text-white">Shërbimet</h4>
+            <ul className="space-y-3 text-sm text-white/60">
+              <li>Dritare PVC & Alumin</li>
+              <li>Dyer Hyrëse & Druri</li>
               <li>Roletne Alumini</li>
-              <li>Riparime</li>
+              <li>Sisteme Xhami</li>
+              <li>Riparime & Mirëmbajtje</li>
             </ul>
           </div>
         </div>
 
-        <div className="border-t border-border mt-8 pt-8 flex flex-col sm:flex-row justify-between items-center">
-          <p className="text-sm text-muted-foreground">
-            © 2025 DEKORI. Të gjitha të drejtat e rezervuara.
+        <div className="border-t border-white/10 mt-12 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+          <p className="text-sm text-white/50">
+            © {new Date().getFullYear()} DEKORI. Të gjitha të drejtat e rezervuara.
           </p>
-          <div className="flex space-x-4 mt-4 sm:mt-0">
-            <a href="#" className="text-muted-foreground hover:text-primary transition-colors"><Facebook className="w-5 h-5" /></a>
-            <a href="#" className="text-muted-foreground hover:text-primary transition-colors"><Instagram className="w-5 h-5" /></a>
-            <a href="#" className="text-muted-foreground hover:text-primary transition-colors"><Linkedin className="w-5 h-5" /></a>
+          <div className="flex space-x-3">
+            {[Facebook, Instagram, Linkedin].map((Icon, i) => (
+              <a
+                key={i}
+                href="#"
+                className="w-10 h-10 rounded-full glass flex items-center justify-center text-white/60 hover:text-primary hover:border-primary/40 transition-all"
+              >
+                <Icon className="w-4 h-4" />
+              </a>
+            ))}
           </div>
         </div>
       </div>
