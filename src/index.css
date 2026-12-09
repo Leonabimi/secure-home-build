@@ -1,59 +1,59 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Instrument+Serif:ital@0;1&display=swap');
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+/*
+  DEKORI — 2026 template direction
+  Layout: inset full-bleed hero, floating pill nav, bento image grids, big rounded tiles.
+  Color: stone (light ground), ink, night (dark sections), bronze (accent), line.
+  Type: Instrument Sans (tight display + body), Instrument Serif italic for accent words.
+*/
 @layer base {
   :root {
-    /* Premium dark charcoal palette with warm gold accent */
-    --background: 0 0% 100%;
-    --foreground: 220 13% 12%;
+    --background: 40 12% 95%;           /* stone */
+    --foreground: 0 0% 7%;              /* ink */
 
     --card: 0 0% 100%;
-    --card-foreground: 220 13% 12%;
+    --card-foreground: 0 0% 7%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 220 13% 12%;
+    --popover-foreground: 0 0% 7%;
 
-    --primary: 38 65% 52%;             /* warm gold */
-    --primary-foreground: 220 25% 8%;
-    --primary-glow: 42 85% 65%;
+    --primary: 0 0% 7%;                 /* ink buttons */
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 28 55% 62%;         /* bronze */
 
-    --charcoal: 220 18% 10%;
-    --charcoal-foreground: 0 0% 98%;
+    --charcoal: 30 4% 7%;               /* night */
+    --charcoal-foreground: 40 12% 95%;
 
-    --secondary: 220 14% 96%;
-    --secondary-foreground: 220 13% 12%;
+    --secondary: 40 10% 90%;
+    --secondary-foreground: 0 0% 7%;
 
-    --muted: 220 14% 96%;
-    --muted-foreground: 220 8% 42%;
+    --muted: 40 10% 90%;
+    --muted-foreground: 30 4% 40%;
 
-    --accent: 38 65% 52%;
-    --accent-foreground: 220 25% 8%;
+    --accent: 28 55% 58%;               /* bronze */
+    --accent-foreground: 0 0% 7%;
 
-    --destructive: 0 84% 60%;
+    --destructive: 0 72% 48%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 220 13% 91%;
-    --input: 220 13% 91%;
-    --ring: 38 65% 52%;
+    --border: 35 8% 85%;                /* line */
+    --input: 35 8% 82%;
+    --ring: 28 55% 52%;
 
     --radius: 1rem;
 
-    /* Premium tokens */
-    --gradient-gold: linear-gradient(135deg, hsl(38 65% 52%) 0%, hsl(42 85% 62%) 50%, hsl(35 70% 48%) 100%);
-    --gradient-charcoal: linear-gradient(135deg, hsl(220 18% 10%) 0%, hsl(220 15% 16%) 100%);
-    --gradient-hero: linear-gradient(180deg, hsl(220 18% 8% / 0.2) 0%, hsl(220 18% 8% / 0.85) 100%);
-    --gradient-glass: linear-gradient(135deg, hsl(0 0% 100% / 0.08) 0%, hsl(0 0% 100% / 0.02) 100%);
-
-    --shadow-gold: 0 20px 60px -20px hsl(38 65% 52% / 0.45);
-    --shadow-soft: 0 12px 40px -12px hsl(220 18% 10% / 0.12);
-    --shadow-elegant: 0 30px 80px -25px hsl(220 18% 10% / 0.25);
-    --shadow-glow: 0 0 60px hsl(38 65% 52% / 0.3);
-
+    --shadow-soft: 0 1px 2px hsl(0 0% 0% / 0.04), 0 12px 32px -12px hsl(0 0% 0% / 0.14);
+    --shadow-elegant: 0 2px 6px hsl(0 0% 0% / 0.05), 0 32px 64px -24px hsl(0 0% 0% / 0.3);
     --ease-premium: cubic-bezier(0.16, 1, 0.3, 1);
-    --transition-smooth: all 0.5s var(--ease-premium);
+
+    /* Legacy tokens for unrouted pages */
+    --gradient-gold: linear-gradient(0deg, hsl(var(--accent)), hsl(var(--accent)));
+    --shadow-gold: var(--shadow-soft);
+    --shadow-glow: var(--shadow-elegant);
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -62,53 +62,6 @@
     --sidebar-accent: 240 4.8% 95.9%;
     --sidebar-accent-foreground: 240 5.9% 10%;
     --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
-  }
-
-  .dark {
-    --background: 220 18% 7%;
-    --foreground: 0 0% 96%;
-
-    --card: 220 18% 10%;
-    --card-foreground: 0 0% 96%;
-
-    --popover: 220 18% 10%;
-    --popover-foreground: 0 0% 96%;
-
-    --primary: 42 85% 60%;
-    --primary-foreground: 220 25% 8%;
-    --primary-glow: 42 90% 70%;
-
-    --charcoal: 220 18% 4%;
-    --charcoal-foreground: 0 0% 98%;
-
-    --secondary: 220 15% 13%;
-    --secondary-foreground: 0 0% 96%;
-
-    --muted: 220 15% 13%;
-    --muted-foreground: 220 8% 65%;
-
-    --accent: 42 85% 60%;
-    --accent-foreground: 220 25% 8%;
-
-    --destructive: 0 70% 50%;
-    --destructive-foreground: 0 0% 100%;
-
-    --border: 220 15% 18%;
-    --input: 220 15% 18%;
-    --ring: 42 85% 60%;
-
-    --gradient-glass: linear-gradient(135deg, hsl(0 0% 100% / 0.06) 0%, hsl(0 0% 100% / 0.01) 100%);
-    --shadow-soft: 0 12px 40px -12px hsl(0 0% 0% / 0.5);
-    --shadow-elegant: 0 30px 80px -25px hsl(0 0% 0% / 0.6);
-
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
 }
@@ -120,47 +73,80 @@
 
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
   }
 
   body {
     @apply bg-background text-foreground antialiased;
-    font-family: 'Inter', system-ui, sans-serif;
-    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    font-family: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
   }
 
   h1, h2, h3, h4 {
-    font-family: 'Playfair Display', Georgia, serif;
-    letter-spacing: -0.02em;
+    font-family: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    font-weight: 500;
+    letter-spacing: -0.035em;
+    line-height: 1;
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background: hsl(var(--accent) / 0.3);
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
   }
 }
 
 @layer components {
+  .shell {
+    @apply mx-auto w-full max-w-[1320px] px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Italic serif accent inside headlines */
+  .serif {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+  }
+
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .marquee {
+    animation: marquee 45s linear infinite;
+  }
+  .marquee-reverse {
+    animation: marquee 45s linear infinite reverse;
+  }
+  .marquee-pause:hover .marquee,
+  .marquee-pause:hover .marquee-reverse {
+    animation-play-state: paused;
+  }
+
+  /* Legacy helpers for unrouted pages */
   .glass {
-    @apply backdrop-blur-xl border border-white/10;
-    background: var(--gradient-glass);
+    @apply backdrop-blur-xl border border-white/15 bg-white/10;
   }
-
   .glass-dark {
-    @apply backdrop-blur-xl border border-white/5;
-    background: linear-gradient(135deg, hsl(220 18% 10% / 0.7) 0%, hsl(220 18% 10% / 0.5) 100%);
+    @apply backdrop-blur-xl border border-white/10 bg-charcoal/70;
   }
-
   .text-gradient-gold {
-    @apply bg-clip-text text-transparent;
-    background-image: var(--gradient-gold);
-  }
-
-  .grain::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    background-image: radial-gradient(hsl(0 0% 100% / 0.03) 1px, transparent 1px);
-    background-size: 4px 4px;
-  }
-
-  .marquee-track {
-    animation: marquee 40s linear infinite;
+    @apply text-accent;
   }
 }
 
@@ -168,10 +154,3 @@
   from { transform: translateX(0); }
   to   { transform: translateX(-50%); }
 }
-
-@keyframes float-soft {
-  0%, 100% { transform: translateY(0) translateX(0); }
-  50%      { transform: translateY(-20px) translateX(10px); }
-}
-
-.animate-float-soft { animation: float-soft 8s ease-in-out infinite; }

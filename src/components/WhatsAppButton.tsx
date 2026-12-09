@@ -6,16 +6,14 @@ const WhatsAppButton = () => (
     href="https://wa.me/38349257164"
     target="_blank"
     rel="noopener noreferrer"
-    initial={{ scale: 0, opacity: 0 }}
+    initial={{ scale: 0.8, opacity: 0 }}
     animate={{ scale: 1, opacity: 1 }}
-    transition={{ delay: 1.5, type: 'spring', stiffness: 200 }}
-    whileHover={{ scale: 1.1 }}
-    whileTap={{ scale: 0.95 }}
-    aria-label="Bisedo në WhatsApp"
-    className="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-2xl shadow-[#25D366]/40 flex items-center justify-center group"
+    transition={{ delay: 1.2, duration: 0.4 }}
+    aria-label="Bisedoni në WhatsApp"
+    className="fixed bottom-5 right-5 z-50 flex h-14 items-center gap-2 rounded-full bg-[#25D366] pl-4 pr-5 text-[0.92rem] font-medium text-white shadow-[var(--shadow-elegant)] transition-transform hover:-translate-y-0.5"
   >
-    <span className="absolute inset-0 rounded-full bg-[#25D366] animate-ping opacity-20" />
-    <MessageCircle className="w-7 h-7 relative" />
+    <MessageCircle className="h-5 w-5" />
+    <span className="hidden sm:inline">WhatsApp</span>
   </motion.a>
 );
 

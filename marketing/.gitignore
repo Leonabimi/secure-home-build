@@ -1,0 +1,8 @@
+# Secrets and tokens
+.env
+.tiktok-token.json
+# Customer data stays off git
+leads/leads.csv
+# Generated in bulk; rebuild with the scripts
+photos/out/
+__pycache__/
